@@ -91,8 +91,13 @@ const LANG = {
         "p4.en": "A Dual-Janus Magnetically Actuated Soft Robotic Platform for Multi-Target Drug Release in the Stomach",
         "p4.role": "1st Author",
         "p4.top": "Manuscript in preparation · target journals: <i>Advanced Functional Materials</i> / <i>Advanced Healthcare Materials</i> (no DOI yet)",
-        "p4.fig1": "Micro/nano structure replication and surface treatment",
-        "p4.fig2": "Multilayer structure and multi-target release in the stomach",
+        "p4.fig1": "Concept: a star-shaped carrier transports stacked drug films to multiple gastric targets",
+        "p4.fig2": "Fabrication: plasma bonding, magnetisation and soft-lithography replication of lotus microstructures",
+        "p4.fig3": "SEM of the electrospun films and lotus-replicated surfaces; contact angle ≈157° for lotus and its replica versus ≈110° for plain PDMS",
+        "p4.fig4": "Magnetic actuation: translational following (0–93 s) and COMSOL analysis of the star magnetisation pattern",
+        "p4.fig5": "Calibration: robot speed tracks magnet speed; maximum translation distance 46 mm, maximum flipping distance 109 mm",
+        "p4.fig6": "Ex vivo porcine stomach: sequential release at three sites (Site I–III) within 121 s by switching the field mode",
+        "p4.fig7": "Endoscopic-view operation in an inflated stomach model, with frame sequences of film delivery and double-film separation",
         "p4.rq": "How can a soft robotic platform actively transport different drug-loaded films to multiple gastric targets and release them sequentially, without restricting the drug-loading materials to the composition of the robot itself?",
         "p4.c1": "<b>Biomimetic micro/nanofabrication and materials engineering.</b> Developed a soft-lithography process to replicate the micro/nanostructure of lotus leaves onto magnetic PDMS substrates, followed by nanoparticle SiO₂ coating and low-surface-energy treatment to create a superhydrophobic backing layer. Prepared chitosan/PVA–berberine electrospun drug-loaded films and explored compatibility with different commercial mucoadhesive films, including chitosan nonwoven films and oral-ulcer patches.",
         "p4.c2": "<b>Dual-Janus robotic architecture and sequential-release mechanism.</b> Proposed a three-part, stacked dual-Janus architecture that decouples magnetic transportation from drug loading: a lotus-leaf-inspired Janus backing layer, one or multiple interchangeable Janus drug films, and a perforated magnetic PDMS clamping layer. The ultrathin magnetic outer shell (combined top and bottom thickness < 0.2 mm) mechanically retains the drug films while enabling magnetic locomotion and flipping. At each target, magnetic reorientation brings the adhesive face into contact with the tissue; subsequent flipping releases the outermost film when tissue adhesion exceeds the mechanical clamping force.",
@@ -101,6 +106,9 @@ const LANG = {
         "p4.results": "Demonstrated compatibility with <b>three different drug-film types</b> and ex vivo sequential release across <b>three target sites</b> using the same robotic platform. Demonstrated revisiting and pressing for improved film adhesion, together with separation of occasional double-film release.",
         "p4.intro1": "The first project showed that a magnetic soft robot can move, unfold and adhere inside the stomach, but a single patch treats one location at a time. Releasing different drugs at multiple targets requires repeated release, active localisation and replaceable drug carriers. Materials research already offers sustained release, multi-stage release and tissue adhesion, yet lacks a carrier that can deliver them to a chosen site and keep operating after release; most gastric adhesive robots release only once, and their drug form is constrained by the body material.",
         "p4.intro2": "This work proposes a dual-Janus platform that decouples carrier from cargo: a magnetic PDMS shell handles locomotion, flipping and clamping, while drug films serve as replaceable consumables. The platform consists of a superhydrophobic lotus backing, one or more Janus drug films, and a perforated magnetic clamping layer. The shell is under 0.2 mm in total top and bottom thickness, made of 70% NdFeB-doped PDMS bonded by oxygen plasma at 45 W for 50 s. At a target the robot flips so that the adhesive face of the outermost film meets tissue; flipping again lets tissue adhesion exceed the clamping force, the film detaches, and the robot carries the remaining films to the next target.",
+        "p4.vid1": "Sequential attachment and release at three sites",
+        "p4.vid2": "Pill pick-up and transport",
+        "p4.vid3": "Lotus-inspired superhydrophobic backing",
         "sec.skills.title": "Research Skills",
         "sk1.t": "Robot design",
         "sk1.d": "Magnetically actuated soft robots, fold–unfold structures, multilayer composites and capsule integration; petal-inspired non-overlapping folding; dual-Janus three-layer clamping and film-by-film release.",
@@ -256,8 +264,13 @@ const LANG = {
         "p4.en": "A Dual-Janus Magnetically Actuated Soft Robotic Platform for Multi-Target Drug Release in the Stomach",
         "p4.role": "第一作者",
         "p4.top": "论文筹备中 · 目标期刊：<i>Advanced Functional Materials</i> / <i>Advanced Healthcare Materials</i>（暂无 DOI）",
-        "p4.fig1": "微纳结构复制与表面处理",
-        "p4.fig2": "多层结构及胃内多靶点释药",
+        "p4.fig1": "概念示意：星形机器人携带叠层药膜依次到达胃内多个靶点",
+        "p4.fig2": "制备流程：等离子体键合、充磁，以及软光刻复刻荷叶微纳结构",
+        "p4.fig3": "静电纺药膜与荷叶复刻表面的 SEM；荷叶及其复刻表面接触角约 157°，空白 PDMS 约 110°",
+        "p4.fig4": "磁驱动：平移跟随（0–93 s）与五角星磁化图案的 COMSOL 分析",
+        "p4.fig5": "标定：机器人速度跟随磁体速度；最大平移距离 46 mm，最大翻转距离 109 mm",
+        "p4.fig6": "离体猪胃：通过切换磁场模式，在 121 s 内完成三个位点（Site I–III）的依次释放",
+        "p4.fig7": "膨胀胃模型中的内镜视角操作，以及药膜递送与双张药膜分离的连续帧",
         "p4.rq": "如何构建一种能够主动运载不同载药材料、在胃内多个靶点实现依次释放的软体机器人平台，同时避免载药材料受到机器人本体材料组成的限制？",
         "p4.c1": "<b>仿生微纳加工与材料化学。</b> 采用软光刻技术，将荷叶表面的微纳结构复刻至磁性 PDMS 基底，并通过纳米 SiO₂ 喷涂与低表面能处理，制备具有超疏水特性的仿生背衬层。自主制备壳聚糖/PVA–小檗碱静电纺丝载药膜，并探索与不同商用黏附载药材料的兼容性，包括壳聚糖无纺布及口腔溃疡贴膜。",
         "p4.c2": "<b>双 Janus 机器人结构与逐张释放机制设计。</b> 提出运载与载药解耦的三部分叠层结构：底部为荷叶仿生 Janus 背衬层，中间为一张或多张可替换、可叠放的 Janus 载药膜，顶部为带有开孔的磁性 PDMS 机械夹持层。通过超薄磁性外壳（顶底两层总厚度小于 0.2 mm）对载药膜进行机械钳制，同时提供磁控运动和翻转能力。机器人到达靶点后，通过磁场翻转使载药膜黏附面接触组织；再次翻转后，当组织黏附力超过机械夹持力时，最外层载药膜脱离，实现逐张释放。",
@@ -266,6 +279,9 @@ const LANG = {
         "p4.results": "完成 <b>三种不同载药膜材料</b>的适配探索，并在离体胃部实验中实现同一机器人平台对 <b>三个靶点的序贯释药</b>。进一步实现对贴附不完全药膜的回访补压，以及偶发双张释放情况下的分离操作。",
         "p4.intro1": "第一项工作证明磁控软体机器人可完成胃内运动、展开与贴附，但单个贴片一次只能处理一个位置；多靶点释放不同药物，要求机器人同时具备多次释放、主动定位与可替换载药材料的能力。材料侧已有大量缓释、多时序释放与组织黏附方案，却缺少能把它们主动送到指定位置、并在释放后继续操作的运载工具；现有胃内贴附机器人多数只能单次释放，载药形态也受本体材料限制。",
         "p4.intro2": "本工作提出“运载—载药解耦”的双 Janus 平台：磁性 PDMS 外壳负责运动、翻转与夹持，药膜作为可替换耗材。平台由超疏水荷叶背衬、一张或多张 Janus 药膜、带开孔的磁性夹持层组成；外壳顶底总厚 &lt; 0.2 mm，采用 70% NdFeB 掺杂 PDMS，经 45 W / 50 s 氧等离子体键合。到达靶点后翻转，使药膜黏附面接触组织；再次翻转，让组织黏附力超过夹持力，最外层药膜脱落，机器人携带剩余药膜前往下一靶点。",
+        "p4.vid1": "三靶点依次贴附与释放",
+        "p4.vid2": "药丸抓取与搬运",
+        "p4.vid3": "荷叶仿生超疏水背衬",
 
         "sec.skills.title": "研究技能",
         "sk1.t": "机器人设计",
@@ -388,9 +404,48 @@ function initMapLightbox() {
     });
 }
 
+function initCarousel() {
+    document.querySelectorAll(".carousel").forEach(function (box) {
+        const track = box.querySelector(".carousel-track");
+        if (!track) return;
+        const slides = Array.prototype.slice.call(track.children);
+        if (slides.length < 2) return;
+
+        const count = box.querySelector(".carousel-count");
+        const prev = box.querySelector(".carousel-prev");
+        const next = box.querySelector(".carousel-next");
+        box.classList.add("is-ready");
+
+        function current() {
+            return Math.round(track.scrollLeft / track.clientWidth) + 1;
+        }
+
+        function goTo(index) {
+            const i = Math.max(0, Math.min(slides.length - 1, index));
+            track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+        }
+
+        function update() {
+            if (count) count.textContent = current() + " / " + slides.length;
+        }
+
+        if (prev) prev.addEventListener("click", function () { goTo(current() - 2); });
+        if (next) next.addEventListener("click", function () { goTo(current()); });
+
+        let timer;
+        track.addEventListener("scroll", function () {
+            clearTimeout(timer);
+            timer = setTimeout(update, 60);
+        });
+        window.addEventListener("resize", update);
+        update();
+    });
+}
+
 document.addEventListener("DOMContentLoaded", function () {
     initLang();
     initMapLightbox();
+    initCarousel();
     document.querySelectorAll(".lang-btn").forEach(function (btn) {
         btn.addEventListener("click", function () {
             applyLang(btn.dataset.lang);

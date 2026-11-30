@@ -207,6 +207,10 @@ body {
 }
 
 /* ===== Main Content ===== */
+.page {
+    min-width: 0;
+}
+
 .page__inner-wrap {
     min-width: 0;
 }
@@ -505,6 +509,107 @@ p.cite.pub-top {
 }
 
 /* ===== Videos ===== */
+/* ===== Figure carousel ===== */
+.carousel {
+    position: relative;
+    margin: 16px 0 4px;
+}
+
+.carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    border: 1px solid #eee;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-track figure {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    margin: 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.carousel-track img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.44;
+    object-fit: contain;
+    display: block;
+    background: #fff;
+}
+
+.carousel-track figcaption {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #777;
+    padding: 8px 40px 10px;
+    text-align: center;
+    border-top: 1px solid #f0f0f0;
+    min-height: 44px;
+}
+
+.carousel-btn {
+    display: none;
+}
+
+.carousel.is-ready .carousel-btn {
+    display: block;
+    position: absolute;
+    top: calc(50% - 30px);
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #888;
+    font-family: inherit;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.carousel.is-ready .carousel-btn:hover {
+    color: #1171ef;
+    border-color: #1171ef;
+}
+
+.carousel-prev {
+    left: 8px;
+}
+
+.carousel-next {
+    right: 8px;
+}
+
+.carousel-count {
+    margin: 6px 0 0;
+    font-size: 12px;
+    color: #999;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .carousel.is-ready .carousel-btn {
+        top: calc(50% - 28px);
+        width: 28px;
+        height: 28px;
+    }
+
+    .carousel-track figcaption {
+        padding: 8px 34px 10px;
+    }
+}
+
 .video-row {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -514,10 +619,12 @@ p.cite.pub-top {
 
 .video-row figure {
     margin: 0;
+    min-width: 0;
 }
 
 .video-row video {
     width: 100%;
+    min-width: 0;
     display: block;
     background: #000;
     border: 1px solid #eee;
